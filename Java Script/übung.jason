@@ -1,0 +1,6 @@
+{
+    brand:"Fiat",
+    type: "PandaFiat"
+    colour: "Grey",
+    speed: 2000
+};
